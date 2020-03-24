@@ -7,3 +7,5 @@ Ruby on Rails is large framework. It's very essential and fast (creator), stable
 3. Self refactor and improve self code.
 4. Try outstanding about framework or library if you use.
 5. Not need fast. You must understand self code which used. 
+### Standard Reference - Rubocop
+[Rubocop](https://rubystyle.guide/)
