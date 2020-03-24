@@ -1,5 +1,5 @@
 simple config: nginx.conf
-``code
+```ruby
 events {}
 
 https {
